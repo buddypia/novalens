@@ -4,6 +4,10 @@
 
 [English](./README.md) | [한국어](./README.ko.md)
 
+> **Status:** Archived hackathon entry, no longer maintained. Two parts of this README describe the original plan rather than the shipped code:
+> - Screenshots are uploaded but not sent to the model. The analysis runs on source code, with a text note that a screenshot was provided.
+> - The GitHub Actions pipeline and the Vitest and Playwright tests are not in this repository, and the API routes do not check Cognito sign-in.
+
 ---
 
 ## What is NovaLens?
